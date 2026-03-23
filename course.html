@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 20px;
+      background-color:white;
+    }
+    h1 {
+      text-align: center;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .card {
+      background: lightblue;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: black;
+      transition: transform 0.2s;
+    }
+    .card:hover{
+        background-color: yellowgreen;
+    }
+    .title {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+    .instructor {
+      color: #555;
+      margin-bottom: 6px;
+    }
+    .price {
+      color: black;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+    .rating {
+      color: tomato;
+    }
+    a{
+      padding-top:10px;
+      display:inline-block;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Available Courses</h1>
+
+<div class="container">
+
+  <div class="card">
+    <div class="title">Web Development</div>
+    <div class="instructor">Instructor: tyla</div>
+    <div class="price">₹999</div>
+    <div class="rating">⭐⭐⭐⭐☆ (4.5)</div>
+    <a href="web.html">View Details</a>
+  </div>
+
+  <div class="card">
+    <div class="title">Python Programming</div>
+    <div class="instructor">Instructor: Dhruv</div>
+    <div class="price">₹1199</div>
+    <div class="rating">⭐⭐⭐⭐⭐ (4.8)</div>
+    <a href="python.html">View Details</a>
+  </div>
+
+  <div class="card">
+    <div class="title">Data Structures & Algorithms</div>
+    <div class="instructor">Instructor: sophie</div>
+    <div class="price">₹1099</div>
+    <div class="rating">⭐⭐⭐⭐⭐ (4.7)</div>
+    <a href="datastructure.html">View Details</a>
+  </div>
+
+</div>
+</body>
+</html>
